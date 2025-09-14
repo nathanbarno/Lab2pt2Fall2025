@@ -1,0 +1,6 @@
+Enter your first name: Nathan
+Enter your middle name: Adam
+Enter your last name: Barno
+
+My name is: Nathan Adam Barno
+My initials are: NAB

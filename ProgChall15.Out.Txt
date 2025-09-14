@@ -1,0 +1,5 @@
+Enter the number of shares purchased: 600
+Enter the price per share: $21.77
+The total cost of shares are: $13,062.00
+The commission cost is: $261.24
+The total cost is: $13,323.24
